@@ -2,6 +2,48 @@
     "releases":  [
                      {
                          "product":  "SY",
+                         "version":  "26Q4-V1.2.6",
+                         "published_at":  "2026-12-14T10:08:49Z",
+                         "notes":  "SY-无限画布 26Q4-V1.2.6\r\n发布日期：2026-12-14\r\n\r\n一、本次更新\r\n- 修复「下载并安装」完成后安装中断的问题：更新包下载完成后会立即启动安装程序，应用退出后仍继续静默安装、覆盖当前安装目录并自动重新打开。\r\n- 修复左侧版本号胶囊的红点角标：远端有新版本时，胶囊右上角会显示红点（1.2.4 上因样式裁剪看不到）。\r\n- 更新与重装都会保留画布、素材、历史与 API 设置。\r\n\r\n二、安装与升级\r\n- Windows：运行「SY-无限画布 安装程序.exe」覆盖安装；画布、素材、输出、历史和 API Key 会自动保留。\r\n- macOS：解压后双击「安装 SY-无限画布.command」；覆盖安装保留 ~/Library/Application Support/SY-无限画布 下的用户数据。\r\n\r\n三、版本号显示\r\n- 侧栏版本号 v1.2.6（季度跟随发布时间自动计算）。",
+                         "release_page":  "https://github.com/PureThoughts/Infinite-Canvas/releases/tag/26Q4-V1.2.6",
+                         "assets":  {
+                                        "windows-x64":  {
+                                                            "name":  "SY-26Q4-V1.2.6-win-x64-setup.exe",
+                                                            "url":  "https://github.com/PureThoughts/Infinite-Canvas/releases/download/26Q4-V1.2.6/SY-26Q4-V1.2.6-win-x64-setup.exe",
+                                                            "size":  48276480,
+                                                            "sha256":  "c57c4c8d4ff072e447280ee4d119994330f1c97866c86f8058050a1f072dbcc9"
+                                                        },
+                                        "macos-arm64":  {
+                                                            "name":  "SY-26Q4-V1.2.6-macos-arm64.zip",
+                                                            "url":  "https://github.com/PureThoughts/Infinite-Canvas/releases/download/26Q4-V1.2.6/SY-26Q4-V1.2.6-macos-arm64.zip",
+                                                            "size":  67473537,
+                                                            "sha256":  "1b3116020db9b0b592fc4ed9b5d7436088f561a63e71a1d63f7fe3e177dd2499"
+                                                        }
+                                    }
+                     },
+                     {
+                         "product":  "WH",
+                         "version":  "26Q4-V1.2.6",
+                         "published_at":  "2026-12-14T10:08:49Z",
+                         "notes":  "WH-无限画布 26Q4-V1.2.6\r\n发布日期：2026-12-14\r\n\r\n一、本次更新\r\n- 修复「下载并安装」完成后安装中断的问题：更新包下载完成后会立即启动安装程序，应用退出后仍继续静默安装、覆盖当前安装目录并自动重新打开。\r\n- 修复左侧版本号胶囊的红点角标：远端有新版本时，胶囊右上角会显示红点（1.2.4 上因样式裁剪看不到）。\r\n- 更新与重装都会保留画布、素材、历史与 API 设置。\r\n\r\n二、安装与升级\r\n- Windows：运行「WH-无限画布 安装程序.exe」覆盖安装；画布、素材、输出、历史和 API Key 会自动保留。\r\n- macOS：解压后双击「安装 WH-无限画布.command」；覆盖安装保留 ~/Library/Application Support/WH-无限画布 下的用户数据。\r\n\r\n三、版本号显示\r\n- 侧栏版本号 v1.2.6（季度跟随发布时间自动计算）。",
+                         "release_page":  "https://github.com/PureThoughts/Infinite-Canvas/releases/tag/26Q4-V1.2.6",
+                         "assets":  {
+                                        "windows-x64":  {
+                                                            "name":  "WH-26Q4-V1.2.6-win-x64-setup.exe",
+                                                            "url":  "https://github.com/PureThoughts/Infinite-Canvas/releases/download/26Q4-V1.2.6/WH-26Q4-V1.2.6-win-x64-setup.exe",
+                                                            "size":  28220928,
+                                                            "sha256":  "c01e8e81faf3607083ec661ad86ad2c3594605178e4d763037e41ec38feebb10"
+                                                        },
+                                        "macos-arm64":  {
+                                                            "name":  "WH-26Q4-V1.2.6-macos-arm64.zip",
+                                                            "url":  "https://github.com/PureThoughts/Infinite-Canvas/releases/download/26Q4-V1.2.6/WH-26Q4-V1.2.6-macos-arm64.zip",
+                                                            "size":  64064813,
+                                                            "sha256":  "6abb7de756359fa9b011cef181f7a198e5d330c0bfd1d201cd1f446c00764449"
+                                                        }
+                                    }
+                     },
+                     {
+                         "product":  "SY",
                          "version":  "26Q4-V1.2.5",
                          "published_at":  "2026-12-14T09:50:15Z",
                          "notes":  "SY-无限画布 26Q4-V1.2.5\r\n发布日期：2026-12-14\r\n\r\n一、本次更新\r\n- 左侧边栏版本号胶囊在检测到远端有新版本时，右上角显示红色圆点提示\r\n- 点击版本号胶囊可直接打开更新对话框；悬停展开为「v1.2.5（26Q4）」\r\n- 修复：更新圆点此前被胶囊圆角裁切、显示不完整\r\n\r\n二、安装与升级\r\n- Windows：运行「SY-无限画布 安装程序.exe」覆盖安装；画布、素材、输出、历史和 API Key 会自动保留。\r\n- macOS：解压后双击「安装 SY-无限画布.command」；覆盖安装保留 ~/Library/Application Support/SY-无限画布 下的用户数据。\r\n\r\n三、版本号显示\r\n- 侧栏版本号 v1.2.5（季度跟随发布时间自动计算）。",
@@ -86,5 +128,5 @@
                      }
                  ],
     "schema":  1,
-    "updated_at":  "2026-12-14T09:50:16Z"
+    "updated_at":  "2026-12-14T10:08:50Z"
 }
