@@ -2,6 +2,36 @@
     "releases":  [
                      {
                          "product":  "SY",
+                         "version":  "26Q4-V1.2.5",
+                         "published_at":  "2026-12-14T08:57:38Z",
+                         "notes":  "SY-无限画布 26Q4-V1.2.4\n发布日期：2026-12-14\n\n一、本版重点：从 GitHub 发布页自动更新\n- 右上角「···」菜单新增「检查更新」；侧栏底部版本号可点击直接检查更新。\n- 发现新版本时弹窗展示当前版本、更新说明和「下载并安装」，并支持「跳过这个版本」「以后再说」。\n- 下载显示实时进度；完成后安装程序静默覆盖安装到原目录并自动重启，画布、素材、设置全部保留。\n- 更新完成后再打开会提示「已经是最新版本」。\n- 「···」按钮出现小红点提示有新版本；Windows 用托盘通知、macOS 用系统通知提醒，点击通知直接打开更新弹窗。\n- 更新弹窗内可勾选「自动检查更新」（默认开启）。\n\n二、版本号显示\n- 侧栏版本号改为动态显示：默认 v1.2.4，鼠标悬停展开为 v1.2.4（26Q4），季度按发布时间自动计算。\n\n三、安装与升级\n- Windows：运行「SY-无限画布 安装程序.exe」，可直接覆盖安装；程序文件更新，用户数据（data/、素材库、输出、历史、API Key）自动保留。也可解压「SY-无限画布-26Q4-V1.2.4.zip」到任意目录运行。\n- macOS：解压后双击「安装 SY-无限画布.command」；覆盖安装保留 ~/Library/Application Support/SY-无限画布 下的用户数据。\n\n四、发布包说明\n- 发布包内 API/.env 为空 Key 且禁用旧版内置自动更新，更新统一走 GitHub 发布页。\n- 画布、素材、会话等用户数据不随包分发；API/locked_endpoint.dat 保存编码后的接口地址。\n- 开发者发布说明见【devtools】/GitHub-发布与自动更新说明.md。\n\n五、安装位置\n- 默认安装目录：D:\\SY-AI\\SY-无限画布（安装时可改）。\n- 卸载：开始菜单「卸载 SY-无限画布」，可选择保留或删除用户数据。",
+                         "release_page":  "https://github.com/PureThoughts/Infinite-Canvas/releases/tag/26Q4-V1.2.5",
+                         "assets":  {
+                                        "windows-x64":  {
+                                                            "name":  "SY-26Q4-V1.2.5-win-x64-setup.exe",
+                                                            "url":  "https://github.com/PureThoughts/Infinite-Canvas/releases/download/26Q4-V1.2.5/SY-26Q4-V1.2.5-win-x64-setup.exe",
+                                                            "size":  48278016,
+                                                            "sha256":  "83f3b09b0fd35a71abf2eeab3c2371bfa78b672287d0c8cfb6c4c6ba9dcdf6f3"
+                                                        }
+                                    }
+                     },
+                     {
+                         "product":  "WH",
+                         "version":  "26Q4-V1.2.5",
+                         "published_at":  "2026-12-14T08:57:38Z",
+                         "notes":  "SY-无限画布 26Q4-V1.2.4\n发布日期：2026-12-14\n\n一、本版重点：从 GitHub 发布页自动更新\n- 右上角「···」菜单新增「检查更新」；侧栏底部版本号可点击直接检查更新。\n- 发现新版本时弹窗展示当前版本、更新说明和「下载并安装」，并支持「跳过这个版本」「以后再说」。\n- 下载显示实时进度；完成后安装程序静默覆盖安装到原目录并自动重启，画布、素材、设置全部保留。\n- 更新完成后再打开会提示「已经是最新版本」。\n- 「···」按钮出现小红点提示有新版本；Windows 用托盘通知、macOS 用系统通知提醒，点击通知直接打开更新弹窗。\n- 更新弹窗内可勾选「自动检查更新」（默认开启）。\n\n二、版本号显示\n- 侧栏版本号改为动态显示：默认 v1.2.4，鼠标悬停展开为 v1.2.4（26Q4），季度按发布时间自动计算。\n\n三、安装与升级\n- Windows：运行「SY-无限画布 安装程序.exe」，可直接覆盖安装；程序文件更新，用户数据（data/、素材库、输出、历史、API Key）自动保留。也可解压「SY-无限画布-26Q4-V1.2.4.zip」到任意目录运行。\n- macOS：解压后双击「安装 SY-无限画布.command」；覆盖安装保留 ~/Library/Application Support/SY-无限画布 下的用户数据。\n\n四、发布包说明\n- 发布包内 API/.env 为空 Key 且禁用旧版内置自动更新，更新统一走 GitHub 发布页。\n- 画布、素材、会话等用户数据不随包分发；API/locked_endpoint.dat 保存编码后的接口地址。\n- 开发者发布说明见【devtools】/GitHub-发布与自动更新说明.md。\n\n五、安装位置\n- 默认安装目录：D:\\SY-AI\\SY-无限画布（安装时可改）。\n- 卸载：开始菜单「卸载 SY-无限画布」，可选择保留或删除用户数据。",
+                         "release_page":  "https://github.com/PureThoughts/Infinite-Canvas/releases/tag/26Q4-V1.2.5",
+                         "assets":  {
+                                        "windows-x64":  {
+                                                            "name":  "WH-26Q4-V1.2.5-win-x64-setup.exe",
+                                                            "url":  "https://github.com/PureThoughts/Infinite-Canvas/releases/download/26Q4-V1.2.5/WH-26Q4-V1.2.5-win-x64-setup.exe",
+                                                            "size":  28222464,
+                                                            "sha256":  "45db158ce3410e441d515f9c1fe58df4cb958fb4f6760d1bc23d86cec13ea7ce"
+                                                        }
+                                    }
+                     },
+                     {
+                         "product":  "SY",
                          "version":  "26Q4-V1.2.4",
                          "published_at":  "2026-12-14T08:55:25Z",
                          "notes":  "SY-无限画布 26Q4-V1.2.4\n发布日期：2026-12-14\n\n一、本版重点：从 GitHub 发布页自动更新\n- 右上角「···」菜单新增「检查更新」；侧栏底部版本号可点击直接检查更新。\n- 发现新版本时弹窗展示当前版本、更新说明和「下载并安装」，并支持「跳过这个版本」「以后再说」。\n- 下载显示实时进度；完成后安装程序静默覆盖安装到原目录并自动重启，画布、素材、设置全部保留。\n- 更新完成后再打开会提示「已经是最新版本」。\n- 「···」按钮出现小红点提示有新版本；Windows 用托盘通知、macOS 用系统通知提醒，点击通知直接打开更新弹窗。\n- 更新弹窗内可勾选「自动检查更新」（默认开启）。\n\n二、版本号显示\n- 侧栏版本号改为动态显示：默认 v1.2.4，鼠标悬停展开为 v1.2.4（26Q4），季度按发布时间自动计算。\n\n三、安装与升级\n- Windows：运行「SY-无限画布 安装程序.exe」，可直接覆盖安装；程序文件更新，用户数据（data/、素材库、输出、历史、API Key）自动保留。也可解压「SY-无限画布-26Q4-V1.2.4.zip」到任意目录运行。\n- macOS：解压后双击「安装 SY-无限画布.command」；覆盖安装保留 ~/Library/Application Support/SY-无限画布 下的用户数据。\n\n四、发布包说明\n- 发布包内 API/.env 为空 Key 且禁用旧版内置自动更新，更新统一走 GitHub 发布页。\n- 画布、素材、会话等用户数据不随包分发；API/locked_endpoint.dat 保存编码后的接口地址。\n- 开发者发布说明见【devtools】/GitHub-发布与自动更新说明.md。\n\n五、安装位置\n- 默认安装目录：D:\\SY-AI\\SY-无限画布（安装时可改）。\n- 卸载：开始菜单「卸载 SY-无限画布」，可选择保留或删除用户数据。",
@@ -44,5 +74,5 @@
                      }
                  ],
     "schema":  1,
-    "updated_at":  "2026-12-14T08:55:28Z"
+    "updated_at":  "2026-12-14T08:57:42Z"
 }
