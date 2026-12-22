@@ -2,6 +2,48 @@
     "releases":  [
                      {
                          "product":  "SY",
+                         "version":  "26Q4-V1.2.9",
+                         "published_at":  "2026-12-22T13:27:34Z",
+                         "notes":  "SY-无限画布 26Q4-V1.2.9\r\n发布日期：2026-12-22\r\n\r\n一、本次更新\r\n- 可灵视频连接与稳定性升级：智能分流下可灵请求直连，任务轮询异常自动重试，修复 Clash/系统代理导致的 502 网关错误。\r\n- 网络代理与接口线路支持热切换：右上角「…」菜单打开「网络代理」，API 设置内切换 CN/US 线路；保存后下一次请求生效，无需重启。\r\n- 新增可灵 kling-4.5-preview，支持文生、图生、首尾帧与草稿样片成片等模式，画布按素材自动选择；可灵官方模型卡片保持独立只读。\r\n- 接入 Seedance 视频模型：sd-2.5 / sd-2.0 / sd-2.0-fast / sd-2.0-mini，自动识别文生、图生、视频编辑、多模态与草稿成片；草稿样片 480p、空白提示词，成片 1080p，画布与 API 设置均支持。\r\n- 默认视频模型列表精简重构：左卡只保留 API 设置供应商的模型，单行展示模型 ID 与协议，首项即默认，支持拖拽排序、草稿保存、失败回滚；可灵官方卡片与可灵 API 密钥独立展示。\r\n- 普通画布与智能画布统一输出预览：点击输出打开居中灯箱，视频自动播放，可手动播放/暂停/拖动/静音/放大，线路、尺寸、时长合并为一个胶囊，视频提示词可复制与再次运行。\r\n- 修复模型/线路切换后的参数继承与输出详情显示；补全暗色模式与英文界面，优化不同窗口宽度下的两列布局与可读性。\r\n\r\n二、安装与升级\r\n- Windows：运行「SY-无限画布_26Q4-V1.2.9_安装程序.exe」覆盖安装；画布、素材、输出、历史和 API Key 会自动保留。\r\n- macOS：解压后双击「安装 SY-无限画布.command」；覆盖安装保留 ~/Library/Application Support/SY-无限画布 下的用户数据。\r\n\r\n三、版本号显示\r\n- 侧栏版本号 v1.2.9（季度跟随发布时间自动计算）。",
+                         "release_page":  "https://github.com/PureThoughts/Infinite-Canvas/releases/tag/26Q4-V1.2.9",
+                         "assets":  {
+                                        "windows-x64":  {
+                                                            "name":  "SY-26Q4-V1.2.9-win-x64-setup.exe",
+                                                            "url":  "https://github.com/PureThoughts/Infinite-Canvas/releases/download/26Q4-V1.2.9/SY-26Q4-V1.2.9-win-x64-setup.exe",
+                                                            "size":  32814080,
+                                                            "sha256":  "f0f06fff93cdf531d69ac255847a468f41b2fe8d8482ae2ac211663378232de2"
+                                                        },
+                                        "macos-arm64":  {
+                                                            "name":  "SY-26Q4-V1.2.9-macos-arm64.zip",
+                                                            "url":  "https://github.com/PureThoughts/Infinite-Canvas/releases/download/26Q4-V1.2.9/SY-26Q4-V1.2.9-macos-arm64.zip",
+                                                            "size":  67603626,
+                                                            "sha256":  "5842949bd17acab1fc8916afb6f4c1116aef61d37133b3ac5db66beba75c7d7a"
+                                                        }
+                                    }
+                     },
+                     {
+                         "product":  "WH",
+                         "version":  "26Q4-V1.2.9",
+                         "published_at":  "2026-12-22T13:27:34Z",
+                         "notes":  "WH-无限画布 26Q4-V1.2.9\r\n发布日期：2026-12-22\r\n\r\n一、本次更新\r\n- 可灵视频连接与稳定性升级：智能分流下可灵请求直连，任务轮询异常自动重试，修复 Clash/系统代理导致的 502 网关错误。\r\n- 网络代理与接口线路支持热切换：右上角「…」菜单打开「网络代理」，API 设置内切换 CN/US 线路；保存后下一次请求生效，无需重启。\r\n- 新增可灵 kling-4.5-preview，支持文生、图生、首尾帧与草稿样片成片等模式，画布按素材自动选择；可灵官方模型卡片保持独立只读。\r\n- 接入 Seedance 视频模型：sd-2.5 / sd-2.0 / sd-2.0-fast / sd-2.0-mini，自动识别文生、图生、视频编辑、多模态与草稿成片；草稿样片 480p、空白提示词，成片 1080p，画布与 API 设置均支持。\r\n- 默认视频模型列表精简重构：左卡只保留 API 设置供应商的模型，单行展示模型 ID 与协议，首项即默认，支持拖拽排序、草稿保存、失败回滚；可灵官方卡片与可灵 API 密钥独立展示。\r\n- 普通画布与智能画布统一输出预览：点击输出打开居中灯箱，视频自动播放，可手动播放/暂停/拖动/静音/放大，线路、尺寸、时长合并为一个胶囊，视频提示词可复制与再次运行。\r\n- 修复模型/线路切换后的参数继承与输出详情显示；补全暗色模式与英文界面，优化不同窗口宽度下的两列布局与可读性。\r\n\r\n二、安装与升级\r\n- Windows：运行「WH-无限画布_26Q4-V1.2.9_安装程序.exe」覆盖安装；画布、素材、输出、历史和 API Key 会自动保留。\r\n- macOS：解压后双击「安装 WH-无限画布.command」；覆盖安装保留 ~/Library/Application Support/WH-无限画布 下的用户数据。\r\n\r\n三、版本号显示\r\n- 侧栏版本号 v1.2.9（季度跟随发布时间自动计算）。",
+                         "release_page":  "https://github.com/PureThoughts/Infinite-Canvas/releases/tag/26Q4-V1.2.9",
+                         "assets":  {
+                                        "windows-x64":  {
+                                                            "name":  "WH-26Q4-V1.2.9-win-x64-setup.exe",
+                                                            "url":  "https://github.com/PureThoughts/Infinite-Canvas/releases/download/26Q4-V1.2.9/WH-26Q4-V1.2.9-win-x64-setup.exe",
+                                                            "size":  28390912,
+                                                            "sha256":  "0838b369d724a05193430d43dac92707df7aa8dd08232dcc610b67c8a7de2fe3"
+                                                        },
+                                        "macos-arm64":  {
+                                                            "name":  "WH-26Q4-V1.2.9-macos-arm64.zip",
+                                                            "url":  "https://github.com/PureThoughts/Infinite-Canvas/releases/download/26Q4-V1.2.9/WH-26Q4-V1.2.9-macos-arm64.zip",
+                                                            "size":  64193261,
+                                                            "sha256":  "e232261352c4a36a4b3873faa29d0e67704aa6767bdea2c5deae031846862a89"
+                                                        }
+                                    }
+                     },
+                     {
+                         "product":  "SY",
                          "version":  "26Q4-V1.2.8",
                          "published_at":  "2026-12-16T04:19:55Z",
                          "notes":  "SY-无限画布 26Q4-V1.2.8\r\n发布日期：2026-12-16\r\n\r\n一、本次更新\r\n- 交互层优化：优化部分界面交互细节，体验更顺滑。\r\n\r\n二、安装与升级\r\n- Windows：运行「SY-无限画布_26Q4-V1.2.8_安装程序.exe」覆盖安装；画布、素材、输出、历史和 API Key 会自动保留。\r\n- macOS：解压后双击「安装 SY-无限画布.command」；覆盖安装保留 ~/Library/Application Support/SY-无限画布 下的用户数据。\r\n\r\n三、版本号显示\r\n- 侧栏版本号 v1.2.8（季度跟随发布时间自动计算）。",
@@ -212,5 +254,5 @@
                      }
                  ],
     "schema":  1,
-    "updated_at":  "2026-12-16T04:19:57Z"
+    "updated_at":  "2026-12-22T13:27:37Z"
 }
