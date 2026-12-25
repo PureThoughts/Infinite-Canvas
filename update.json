@@ -2,6 +2,48 @@
     "releases":  [
                      {
                          "product":  "SY",
+                         "version":  "26Q4-V1.3.0",
+                         "published_at":  "2026-12-25T07:59:08Z",
+                         "notes":  "SY-无限画布 26Q4-V1.3.0\n发布日期：2026-12-25\n\n一、本次更新\n- 可灵 3.0 接入：新增 kling-3.0-turbo 与 kling-3.0（含 Kling 3.0 / 3.0 Omni），覆盖文生、图生、首尾帧、Omni 多模态与动作控制，并支持主体引用、音色库及对应参数校验。\n- 智能画布生成面板升级：顶栏改为“图片/视频 → 服务商 → 模型”的顺序，底部不再重复服务商和模型；长模型 ID 可完整显示；图片默认尺寸调整为“原图比例 + 2K”，图片生成不再提供 1K，旧画布自动兼容。\n- 输出节点更清爽：普通画布与智能画布的视频输出不再显示请求信息卡；智能画布的图片输出也统一移除请求信息卡、节点线路胶囊和请求日志入口，线路与请求详情仍保留在灯箱和数据层中。\n- 启动器体验优化：右上角“…”菜单六项图标统一为同尺寸彩色圆角图标，并修正关闭确认浮层中过时的版本号文案。\n- SY 专属配置保留：沿用 SY 品牌、更新渠道、默认视频模型 MiniMax-H3 与原有接口线路配置，并追加可灵 3.0 两款模型。\n\n二、安装与升级\n- Windows：运行「SY-无限画布_26Q4-V1.3.0_安装程序.exe」覆盖安装；画布、素材、输出、历史和 API Key 会自动保留。\n- macOS：使用「SY-无限画布-26Q4-V1.3.0-macOS-arm64-installer.zip」对应的 macOS 安装包；覆盖安装保留用户数据。\n\n三、版本号显示\n- 侧栏版本号 v1.3.0（季度跟随发布时间自动计算）。",
+                         "release_page":  "https://github.com/PureThoughts/Infinite-Canvas/releases/tag/26Q4-V1.3.0",
+                         "assets":  {
+                                        "windows-x64":  {
+                                                            "name":  "SY-26Q4-V1.3.0-win-x64-setup.exe",
+                                                            "url":  "https://github.com/PureThoughts/Infinite-Canvas/releases/download/26Q4-V1.3.0/SY-26Q4-V1.3.0-win-x64-setup.exe",
+                                                            "size":  32896512,
+                                                            "sha256":  "eeed047869efd88fd5ce26d9e51026235a40241c783b2112d5a97491bd5bb54c"
+                                                        },
+                                        "macos-arm64":  {
+                                                            "name":  "SY-26Q4-V1.3.0-macos-arm64.zip",
+                                                            "url":  "https://github.com/PureThoughts/Infinite-Canvas/releases/download/26Q4-V1.3.0/SY-26Q4-V1.3.0-macos-arm64.zip",
+                                                            "size":  67685555,
+                                                            "sha256":  "94ddeefeaa7f59ff705f808ace918ca5488a57876cf663ba59b511d2ea5154bc"
+                                                        }
+                                    }
+                     },
+                     {
+                         "product":  "WH",
+                         "version":  "26Q4-V1.3.0",
+                         "published_at":  "2026-12-25T07:59:08Z",
+                         "notes":  "WH-无限画布 26Q4-V1.3.0\n发布日期：2026-12-25\n\n一、本次更新\n- 可灵 3.0 接入：新增 kling-3.0-turbo 与 kling-3.0（含 Kling 3.0 / 3.0 Omni），覆盖文生、图生、首尾帧、Omni 多模态与动作控制，并支持主体引用、音色库及对应参数校验。\n- 智能画布生成面板升级：顶栏改为“图片/视频 → 服务商 → 模型”的顺序，底部不再重复服务商和模型；长模型 ID 可完整显示；图片默认尺寸调整为“原图比例 + 2K”，图片生成不再提供 1K，旧画布自动兼容。\n- 输出节点更清爽：普通画布与智能画布的视频输出不再显示请求信息卡；智能画布的图片输出也统一移除请求信息卡、节点线路胶囊和请求日志入口，线路与请求详情仍保留在灯箱和数据层中。\n- 启动器体验优化：右上角“…”菜单六项图标统一为同尺寸彩色圆角图标，并修正关闭确认浮层中过时的版本号文案。\n- WH 专属配置保留：沿用 WH 品牌、更新渠道、默认视频模型 sd-2.0-mini 与原有接口线路配置，并追加可灵 3.0 两款模型。\n\n二、安装与升级\n- Windows：运行「WH-无限画布_26Q4-V1.3.0_安装程序.exe」覆盖安装；画布、素材、输出、历史和 API Key 会自动保留。\n- macOS：使用「WH-无限画布-26Q4-V1.3.0-macOS-arm64-installer.zip」对应的 macOS 安装包；覆盖安装保留用户数据。\n\n三、版本号显示\n- 侧栏版本号 v1.3.0（季度跟随发布时间自动计算）。",
+                         "release_page":  "https://github.com/PureThoughts/Infinite-Canvas/releases/tag/26Q4-V1.3.0",
+                         "assets":  {
+                                        "windows-x64":  {
+                                                            "name":  "WH-26Q4-V1.3.0-win-x64-setup.exe",
+                                                            "url":  "https://github.com/PureThoughts/Infinite-Canvas/releases/download/26Q4-V1.3.0/WH-26Q4-V1.3.0-win-x64-setup.exe",
+                                                            "size":  28473344,
+                                                            "sha256":  "6ea0452c17637424e36e2471ab63082f71285fe795afbb26bfbf522334f59761"
+                                                        },
+                                        "macos-arm64":  {
+                                                            "name":  "WH-26Q4-V1.3.0-macos-arm64.zip",
+                                                            "url":  "https://github.com/PureThoughts/Infinite-Canvas/releases/download/26Q4-V1.3.0/WH-26Q4-V1.3.0-macos-arm64.zip",
+                                                            "size":  64275222,
+                                                            "sha256":  "c9729a9a1341ca0dfb4e845732eca775bad9d24b20a241c3244e038bcf822cf1"
+                                                        }
+                                    }
+                     },
+                     {
+                         "product":  "SY",
                          "version":  "26Q4-V1.2.9",
                          "published_at":  "2026-12-22T13:27:34Z",
                          "notes":  "SY-无限画布 26Q4-V1.2.9\r\n发布日期：2026-12-22\r\n\r\n一、本次更新\r\n- 可灵视频连接与稳定性升级：智能分流下可灵请求直连，任务轮询异常自动重试，修复 Clash/系统代理导致的 502 网关错误。\r\n- 网络代理与接口线路支持热切换：右上角「…」菜单打开「网络代理」，API 设置内切换 CN/US 线路；保存后下一次请求生效，无需重启。\r\n- 新增可灵 kling-4.5-preview，支持文生、图生、首尾帧与草稿样片成片等模式，画布按素材自动选择；可灵官方模型卡片保持独立只读。\r\n- 接入 Seedance 视频模型：sd-2.5 / sd-2.0 / sd-2.0-fast / sd-2.0-mini，自动识别文生、图生、视频编辑、多模态与草稿成片；草稿样片 480p、空白提示词，成片 1080p，画布与 API 设置均支持。\r\n- 默认视频模型列表精简重构：左卡只保留 API 设置供应商的模型，单行展示模型 ID 与协议，首项即默认，支持拖拽排序、草稿保存、失败回滚；可灵官方卡片与可灵 API 密钥独立展示。\r\n- 普通画布与智能画布统一输出预览：点击输出打开居中灯箱，视频自动播放，可手动播放/暂停/拖动/静音/放大，线路、尺寸、时长合并为一个胶囊，视频提示词可复制与再次运行。\r\n- 修复模型/线路切换后的参数继承与输出详情显示；补全暗色模式与英文界面，优化不同窗口宽度下的两列布局与可读性。\r\n\r\n二、安装与升级\r\n- Windows：运行「SY-无限画布_26Q4-V1.2.9_安装程序.exe」覆盖安装；画布、素材、输出、历史和 API Key 会自动保留。\r\n- macOS：解压后双击「安装 SY-无限画布.command」；覆盖安装保留 ~/Library/Application Support/SY-无限画布 下的用户数据。\r\n\r\n三、版本号显示\r\n- 侧栏版本号 v1.2.9（季度跟随发布时间自动计算）。",
@@ -254,5 +296,5 @@
                      }
                  ],
     "schema":  1,
-    "updated_at":  "2026-12-22T13:27:37Z"
+    "updated_at":  "2026-12-25T07:59:09Z"
 }
